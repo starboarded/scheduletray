@@ -1,5 +1,5 @@
 {
-  "version": "2.6.1",
-  "url": "https://github.com/starboarded/scheduletray/releases/download/v2.6.1/Schedule-Tray-Setup-2.6.1.exe",
-  "notes": "Redesigned the mini widget to reuse the exact same card design as the normal current-class card, minus the teacher/room/time line -- title, progress bar, percent done, and minutes left only."
+  "version": "2.7.0",
+  "url": "https://github.com/starboarded/scheduletray/releases/download/v2.7.0/Schedule-Tray-Setup-2.7.0.exe",
+  "notes": "Offline mode: schedule and planner are cached on disk and keep working without a connection; changes made offline are timestamped and sync automatically when back online. New connection status line at the bottom of the settings pop-up."
 }
