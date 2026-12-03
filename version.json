@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0",
-  "url": "https://github.com/starboarded/scheduletray/releases/download/v2.7.0/Schedule-Tray-Setup-2.7.0.exe",
-  "notes": "Offline mode: schedule and planner are cached on disk and keep working without a connection; changes made offline are timestamped and sync automatically when back online. New connection status line at the bottom of the settings pop-up."
+  "version": "2.7.1",
+  "url": "https://github.com/starboarded/scheduletray/releases/download/v2.7.1/Schedule-Tray-Setup-2.7.1.exe",
+  "notes": "Fixes the popup window occasionally snapping to the wrong height when switching between dashboard, friend schedules and the Planner."
 }
